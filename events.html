@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Events | SMIU Events Portal</title>
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+<link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;700&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
+<link href="css/style.css" rel="stylesheet">
+</head>
+<body>
+<header>
+<nav class="navbar navbar-expand-lg navbar-dark site-navbar fixed-top">
+<div class="container">
+<a class="navbar-brand" href="index.html"><i class="bi bi-calendar-event-fill me-2"></i>SMIU Events</a>
+<button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav" aria-controls="mainNav" aria-expanded="false" aria-label="Toggle navigation"><span class="navbar-toggler-icon"></span></button>
+<div class="collapse navbar-collapse" id="mainNav"><ul class="navbar-nav ms-auto"><li class="nav-item"><a class="nav-link" href="index.html">Home</a></li><li class="nav-item"><a class="nav-link active" href="events.html" aria-current=page>Events</a></li><li class="nav-item"><a class="nav-link" href="societies.html">Societies</a></li><li class="nav-item"><a class="nav-link" href="register.html">Register</a></li><li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li></ul></div>
+</div></nav></header>
+<main>
+<section class="page-header"><div class="container"><h1>All events</h1><p>Search by title or filter by category.</p></div></section>
+<section class="py-5"><div class="container">
+<div class="row g-3 mb-4"><div class="col-md-8"><label for="searchInput" class="form-label">Search events</label>
+<input type="search" id="searchInput" class="form-control" placeholder="Type an event title..."></div>
+<div class="col-md-4"><label for="categoryFilter" class="form-label">Category</label><select id="categoryFilter" class="form-select"><option value="all">All categories</option><option>Academic</option><option>Career</option><option>Cultural</option><option>Sports</option><option>Technology</option><option>Workshop</option></select></div></div>
+<div class="row g-4" id="eventGrid"><div class="col-sm-6 col-lg-3 event-item" data-title="tech innovation summit" data-cat="Technology"><article class="card h-100 event-card">
+<img src="images/events/e1.jpg" class="card-img-top" alt="Poster for Tech Innovation Summit"><div class="card-body d-flex flex-column">
+<span class="badge badge-cat align-self-start mb-2">Technology</span><h3 class="h5 card-title">Tech Innovation Summit</h3>
+<p class="small text-muted mb-1"><i class="bi bi-calendar3 me-1"></i>12 Dec 2026</p><p class="card-text">Talks and demos on AI, cloud and robotics from industry guests.</p>
+<a href="event-details.html?id=1" class="btn btn-brand mt-auto">View Details</a></div></article></div>
+<div class="col-sm-6 col-lg-3 event-item" data-title="annual sports gala" data-cat="Sports"><article class="card h-100 event-card">
+<img src="images/events/e2.jpg" class="card-img-top" alt="Poster for Annual Sports Gala"><div class="card-body d-flex flex-column">
+<span class="badge badge-cat align-self-start mb-2">Sports</span><h3 class="h5 card-title">Annual Sports Gala</h3>
+<p class="small text-muted mb-1"><i class="bi bi-calendar3 me-1"></i>15 Dec 2026</p><p class="card-text">A full day of athletics, relay races and prize distribution.</p>
+<a href="event-details.html?id=2" class="btn btn-brand mt-auto">View Details</a></div></article></div>
+<div class="col-sm-6 col-lg-3 event-item" data-title="cultural night" data-cat="Cultural"><article class="card h-100 event-card">
+<img src="images/events/e3.jpg" class="card-img-top" alt="Poster for Cultural Night"><div class="card-body d-flex flex-column">
+<span class="badge badge-cat align-self-start mb-2">Cultural</span><h3 class="h5 card-title">Cultural Night</h3>
+<p class="small text-muted mb-1"><i class="bi bi-calendar3 me-1"></i>18 Dec 2026</p><p class="card-text">Music, dance and food stalls celebrating Sindh's heritage.</p>
+<a href="event-details.html?id=3" class="btn btn-brand mt-auto">View Details</a></div></article></div>
+<div class="col-sm-6 col-lg-3 event-item" data-title="ai & data workshop" data-cat="Workshop"><article class="card h-100 event-card">
+<img src="images/events/e4.jpg" class="card-img-top" alt="Poster for AI & Data Workshop"><div class="card-body d-flex flex-column">
+<span class="badge badge-cat align-self-start mb-2">Workshop</span><h3 class="h5 card-title">AI & Data Workshop</h3>
+<p class="small text-muted mb-1"><i class="bi bi-calendar3 me-1"></i>20 Dec 2026</p><p class="card-text">Hands-on Python and machine learning session for beginners.</p>
+<a href="event-details.html?id=4" class="btn btn-brand mt-auto">View Details</a></div></article></div>
+<div class="col-sm-6 col-lg-3 event-item" data-title="inter-department debate" data-cat="Academic"><article class="card h-100 event-card">
+<img src="images/events/e5.jpg" class="card-img-top" alt="Poster for Inter-Department Debate"><div class="card-body d-flex flex-column">
+<span class="badge badge-cat align-self-start mb-2">Academic</span><h3 class="h5 card-title">Inter-Department Debate</h3>
+<p class="small text-muted mb-1"><i class="bi bi-calendar3 me-1"></i>22 Dec 2026</p><p class="card-text">Departments compete in an English and Urdu debate league.</p>
+<a href="event-details.html?id=5" class="btn btn-brand mt-auto">View Details</a></div></article></div>
+<div class="col-sm-6 col-lg-3 event-item" data-title="career fair 2027" data-cat="Career"><article class="card h-100 event-card">
+<img src="images/events/e6.jpg" class="card-img-top" alt="Poster for Career Fair 2027"><div class="card-body d-flex flex-column">
+<span class="badge badge-cat align-self-start mb-2">Career</span><h3 class="h5 card-title">Career Fair 2027</h3>
+<p class="small text-muted mb-1"><i class="bi bi-calendar3 me-1"></i>05 Jan 2027</p><p class="card-text">Meet recruiters, submit CVs and join mock interviews.</p>
+<a href="event-details.html?id=6" class="btn btn-brand mt-auto">View Details</a></div></article></div>
+<div class="col-sm-6 col-lg-3 event-item" data-title="hackathon 24" data-cat="Technology"><article class="card h-100 event-card">
+<img src="images/events/e7.jpg" class="card-img-top" alt="Poster for Hackathon 24"><div class="card-body d-flex flex-column">
+<span class="badge badge-cat align-self-start mb-2">Technology</span><h3 class="h5 card-title">Hackathon 24</h3>
+<p class="small text-muted mb-1"><i class="bi bi-calendar3 me-1"></i>10 Jan 2027</p><p class="card-text">24-hour team coding challenge with mentors and prizes.</p>
+<a href="event-details.html?id=7" class="btn btn-brand mt-auto">View Details</a></div></article></div>
+<div class="col-sm-6 col-lg-3 event-item" data-title="art & photography exhibition" data-cat="Cultural"><article class="card h-100 event-card">
+<img src="images/events/e8.jpg" class="card-img-top" alt="Poster for Art & Photography Exhibition"><div class="card-body d-flex flex-column">
+<span class="badge badge-cat align-self-start mb-2">Cultural</span><h3 class="h5 card-title">Art & Photography Exhibition</h3>
+<p class="small text-muted mb-1"><i class="bi bi-calendar3 me-1"></i>14 Jan 2027</p><p class="card-text">Student artwork and photography displayed across campus.</p>
+<a href="event-details.html?id=8" class="btn btn-brand mt-auto">View Details</a></div></article></div>
+<div class="col-sm-6 col-lg-3 event-item" data-title="inter-varsity cricket cup" data-cat="Sports"><article class="card h-100 event-card">
+<img src="images/events/e9.jpg" class="card-img-top" alt="Poster for Inter-Varsity Cricket Cup"><div class="card-body d-flex flex-column">
+<span class="badge badge-cat align-self-start mb-2">Sports</span><h3 class="h5 card-title">Inter-Varsity Cricket Cup</h3>
+<p class="small text-muted mb-1"><i class="bi bi-calendar3 me-1"></i>18 Jan 2027</p><p class="card-text">Knockout cricket tournament with teams from Karachi universities.</p>
+<a href="event-details.html?id=9" class="btn btn-brand mt-auto">View Details</a></div></article></div>
+<div class="col-sm-6 col-lg-3 event-item" data-title="research poster day" data-cat="Academic"><article class="card h-100 event-card">
+<img src="images/events/e10.jpg" class="card-img-top" alt="Poster for Research Poster Day"><div class="card-body d-flex flex-column">
+<span class="badge badge-cat align-self-start mb-2">Academic</span><h3 class="h5 card-title">Research Poster Day</h3>
+<p class="small text-muted mb-1"><i class="bi bi-calendar3 me-1"></i>25 Jan 2027</p><p class="card-text">Present final-year and research projects to faculty judges.</p>
+<a href="event-details.html?id=10" class="btn btn-brand mt-auto">View Details</a></div></article></div>
+<div class="col-sm-6 col-lg-3 event-item" data-title="resume & linkedin workshop" data-cat="Workshop"><article class="card h-100 event-card">
+<img src="images/events/e11.jpg" class="card-img-top" alt="Poster for Resume & LinkedIn Workshop"><div class="card-body d-flex flex-column">
+<span class="badge badge-cat align-self-start mb-2">Workshop</span><h3 class="h5 card-title">Resume & LinkedIn Workshop</h3>
+<p class="small text-muted mb-1"><i class="bi bi-calendar3 me-1"></i>28 Jan 2027</p><p class="card-text">Build a strong CV and online profile with career coaches.</p>
+<a href="event-details.html?id=11" class="btn btn-brand mt-auto">View Details</a></div></article></div>
+<div class="col-sm-6 col-lg-3 event-item" data-title="charity music concert" data-cat="Cultural"><article class="card h-100 event-card">
+<img src="images/events/e12.jpg" class="card-img-top" alt="Poster for Charity Music Concert"><div class="card-body d-flex flex-column">
+<span class="badge badge-cat align-self-start mb-2">Cultural</span><h3 class="h5 card-title">Charity Music Concert</h3>
+<p class="small text-muted mb-1"><i class="bi bi-calendar3 me-1"></i>01 Feb 2027</p><p class="card-text">Live bands performing to raise funds for flood relief.</p>
+<a href="event-details.html?id=12" class="btn btn-brand mt-auto">View Details</a></div></article></div>
+</div>
+<div id="noResults" class="alert alert-warning mt-4 d-none" role="alert"><i class="bi bi-exclamation-triangle me-2"></i>No events match your search. Try a different title or category.</div>
+<h2 class="section-title mt-5">Event schedule</h2><div class="table-responsive"><table class="table table-striped table-hover align-middle">
+<thead><tr><th>Event</th><th>Date</th><th>Time</th><th>Venue</th><th>Category</th></tr></thead><tbody><tr><td>Tech Innovation Summit</td><td>12 Dec 2026</td><td>10:00 AM - 4:00 PM</td><td>Sports Ground</td><td><span class='badge badge-cat'>Technology</span></td></tr><tr><td>Annual Sports Gala</td><td>15 Dec 2026</td><td>10:00 AM - 4:00 PM</td><td>Open Air Theatre</td><td><span class='badge badge-cat'>Sports</span></td></tr><tr><td>Cultural Night</td><td>18 Dec 2026</td><td>10:00 AM - 4:00 PM</td><td>Computer Lab 3</td><td><span class='badge badge-cat'>Cultural</span></td></tr><tr><td>AI & Data Workshop</td><td>20 Dec 2026</td><td>10:00 AM - 4:00 PM</td><td>Seminar Hall</td><td><span class='badge badge-cat'>Workshop</span></td></tr><tr><td>Inter-Department Debate</td><td>22 Dec 2026</td><td>10:00 AM - 4:00 PM</td><td>Admin Block Lawn</td><td><span class='badge badge-cat'>Academic</span></td></tr><tr><td>Career Fair 2027</td><td>05 Jan 2027</td><td>10:00 AM - 4:00 PM</td><td>Main Auditorium</td><td><span class='badge badge-cat'>Career</span></td></tr><tr><td>Hackathon 24</td><td>10 Jan 2027</td><td>10:00 AM - 4:00 PM</td><td>Sports Ground</td><td><span class='badge badge-cat'>Technology</span></td></tr><tr><td>Art & Photography Exhibition</td><td>14 Jan 2027</td><td>10:00 AM - 4:00 PM</td><td>Open Air Theatre</td><td><span class='badge badge-cat'>Cultural</span></td></tr><tr><td>Inter-Varsity Cricket Cup</td><td>18 Jan 2027</td><td>10:00 AM - 4:00 PM</td><td>Computer Lab 3</td><td><span class='badge badge-cat'>Sports</span></td></tr><tr><td>Research Poster Day</td><td>25 Jan 2027</td><td>10:00 AM - 4:00 PM</td><td>Seminar Hall</td><td><span class='badge badge-cat'>Academic</span></td></tr><tr><td>Resume & LinkedIn Workshop</td><td>28 Jan 2027</td><td>10:00 AM - 4:00 PM</td><td>Admin Block Lawn</td><td><span class='badge badge-cat'>Workshop</span></td></tr><tr><td>Charity Music Concert</td><td>01 Feb 2027</td><td>10:00 AM - 4:00 PM</td><td>Main Auditorium</td><td><span class='badge badge-cat'>Cultural</span></td></tr></tbody></table></div></div></section></main>
+<footer class="site-footer">
+<div class="container"><div class="row g-4">
+<div class="col-md-4"><h2 class="h5">SMIU Events Portal</h2><p>Discover events, join societies and stay connected with campus life at Sindh Madressatul Islam University.</p></div>
+<div class="col-md-4"><h2 class="h5">Quick links</h2><ul class="list-unstyled">
+<li><a href="index.html">Home</a></li><li><a href="events.html">Events</a></li><li><a href="societies.html">Societies</a></li><li><a href="register.html">Register</a></li><li><a href="contact.html">Contact</a></li></ul></div>
+<div class="col-md-4"><h2 class="h5">Contact</h2><p class="mb-1"><i class="bi bi-geo-alt me-2"></i>SMIU, Aiwan-e-Tijarat Road, Karachi</p>
+<p class="mb-1"><i class="bi bi-envelope me-2"></i>events@smiu.edu.pk (sample)</p><p><i class="bi bi-telephone me-2"></i>+92 21 1234 5678 (sample)</p></div>
+</div><hr><p class="text-center mb-0 small">&copy; 2026 SMIU Events Portal. Student project.</p></div>
+</footer>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script src="js/events.js"></script>
+</body>
+</html>

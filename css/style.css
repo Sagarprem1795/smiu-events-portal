@@ -1,0 +1,42 @@
+:root{--brand:#0f4c5c;--brand-dark:#0a3540;--accent:#e36414;--soft:#f3f7f8;--ink:#1d2b30;--radius:10px;--shadow:0 4px 14px rgba(15,76,92,.12);--shadow-lg:0 10px 26px rgba(15,76,92,.22)}
+html{scroll-behavior:smooth}
+body{font-family:'Source Sans 3',sans-serif;color:var(--ink);padding-top:62px;font-size:1.05rem}
+h1,h2,h3,h4,h5,.navbar-brand{font-family:'Bricolage Grotesque',sans-serif;font-weight:700}
+.site-navbar{background:var(--brand);box-shadow:var(--shadow)}
+.site-navbar .nav-link{color:#d7e8ec;transition:color .2s,border-color .2s;border-bottom:2px solid transparent}
+.site-navbar .nav-link:hover{color:#fff}
+.site-navbar .nav-link.active{color:#fff;border-bottom-color:var(--accent)}
+.btn-brand{background:var(--accent);border-color:var(--accent);color:#fff;font-weight:600;transition:transform .2s,box-shadow .2s,background .2s}
+.btn-brand:hover,.btn-brand:focus{background:#c9540f;border-color:#c9540f;color:#fff;transform:translateY(-2px);box-shadow:var(--shadow)}
+.btn-outline-brand{border:2px solid var(--brand);color:var(--brand);font-weight:600;transition:all .2s}
+.btn-outline-brand:hover{background:var(--brand);color:#fff}
+.hero{background:linear-gradient(90deg,rgba(8,30,40,.85),rgba(8,30,40,.35)),url('../images/hero.jpg') center/cover;min-height:70vh;display:flex;align-items:center;color:#fff}
+.hero h1{font-size:clamp(2rem,6vw,3.6rem);max-width:14ch}
+.hero-content{padding:3rem 0;max-width:560px}
+.page-header{background:var(--brand);color:#fff;padding:3rem 0}
+.page-header p{margin:0;color:#cfe3e8}
+.section-title{margin-bottom:1.5rem;color:var(--brand)}
+.bg-soft{background:var(--soft)}
+.event-card{border:0;border-radius:var(--radius);box-shadow:var(--shadow);transition:transform .25s,box-shadow .25s;overflow:hidden}
+.event-card:hover{transform:translateY(-6px);box-shadow:var(--shadow-lg)}
+.event-card .card-img-top{aspect-ratio:16/10;object-fit:cover}
+.badge-cat{background:var(--brand);color:#fff;font-weight:600}
+.carousel-img{height:420px;object-fit:cover}
+.carousel-caption{background:rgba(8,30,40,.65);border-radius:var(--radius);padding:1rem}
+.feature-box{text-align:center;padding:2rem 1.5rem;border-radius:var(--radius);background:#fff;box-shadow:var(--shadow);height:100%;transition:transform .25s}
+.feature-box:hover{transform:translateY(-4px)}
+.feature-icon{font-size:2.4rem;color:var(--accent)}
+.stats-band{background:var(--brand-dark);color:#fff}
+.stat{display:flex;flex-direction:column}
+.stat-num{font-family:'Bricolage Grotesque',sans-serif;font-size:2.6rem;color:#ffb066}
+.detail-banner{background:linear-gradient(rgba(8,30,40,.7),rgba(8,30,40,.7)),var(--brand) center/cover;color:#fff;padding:5rem 0}
+.form-card{max-width:900px;margin:auto;box-shadow:var(--shadow);border:0}
+.team-photo{width:110px;height:110px;border-radius:50%;object-fit:cover;box-shadow:var(--shadow)}
+.map-box{margin-top:auto;min-height:160px;border:2px dashed var(--brand);border-radius:var(--radius);display:flex;flex-direction:column;align-items:center;justify-content:center;color:var(--brand);font-size:1.5rem}
+.form-control:focus,.form-select:focus{border-color:var(--brand);box-shadow:0 0 0 .2rem rgba(15,76,92,.2)}
+.site-footer{background:var(--brand-dark);color:#cfe3e8;padding:3rem 0 1.5rem}
+.site-footer a{color:#cfe3e8;text-decoration:none;transition:color .2s}
+.site-footer a:hover{color:#fff;text-decoration:underline}
+.table thead{background:var(--brand);color:#fff}
+@media(max-width:575.98px){.carousel-img{height:260px}.hero{min-height:60vh}.carousel-caption{position:static;border-radius:0}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
